@@ -74,3 +74,104 @@ car1 = Car("Fortuner", "Toyota", "Diesel", 5500000)
 car1.display_details()
 
 car1.calculate_discount(10)
+
+#single inheritance
+
+class Animal:
+    def speak(self):
+        print("Animal speaks")
+
+class Dog(Animal):
+    def bark(self):
+        print("Dog barks")
+
+# Creating objects
+animal = Animal()
+dog = Dog()
+
+animal.speak()
+dog.speak()
+dog.bark()
+
+#multiple inheritance
+class flyer:
+    def fly(self):
+        print("Flying")
+
+class Bird(flyer):
+    def __init__(self, name):
+        self.name = name
+
+    def describe(self):
+        print("Name:", self.name)
+
+# Creating object
+bird = Bird("Eagle")
+
+# Calling methods
+bird.fly()
+bird.describe()
+
+#multilevel inheritance
+class Animal:
+    def speak(self):
+        print("Animal speaks")
+
+class Dog(Animal):
+    def bark(self):
+        print("Dog barks")
+
+class Puppy(Dog):
+    def weep(self):
+        print("Puppy weeps")
+
+# Creating objects
+animal = Animal()
+dog = Dog()
+puppy = Puppy()
+
+animal.speak()
+dog.speak()
+dog.bark()
+puppy.speak()
+puppy.bark()
+puppy.weep()
+
+#hierarchical inheritance
+class Animal:
+
+    def eat(self):
+        print("Animal is eating")
+
+
+class Dog(Animal):
+
+    def bark(self):
+        print("Dog is barking")
+
+
+class Cat(Animal):
+
+    def sound(self):
+        print("Cat says Meow")
+
+
+class Cow(Animal):
+
+    def sound(self):
+        print("Cow says Moo")
+
+
+# Creating objects
+d = Dog()
+c = Cat()
+w = Cow()
+
+d.eat()
+d.bark()
+
+c.eat()
+c.sound()
+
+w.eat()
+w.sound()

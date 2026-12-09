@@ -1,0 +1,4 @@
+Hello Python
+Welcome to Python File Handling.
+Hello Lalit!
+I am learning Python.
